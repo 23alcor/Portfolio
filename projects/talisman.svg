@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450" role="img" aria-labelledby="title description">
+  <title id="title">Talisman: shared context for AI</title>
+  <desc id="description">AI tools connect through Talisman to a Markdown vault, sharing context and capturing sessions through one write path.</desc>
+  <rect width="720" height="450" fill="#101722"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="73" fill="#fff" font-size="39" font-weight="700">Talisman</text>
+    <text x="44" y="113" fill="#a6b2c2" font-size="23">Explain your work once. Every AI gets it.</text>
+    <g fill="none" stroke="#ffad45" stroke-width="3" stroke-linecap="round">
+      <path d="M205 245h63m-14-12 14 12-14 12M452 245h63m-14-12 14 12-14 12"/>
+    </g>
+    <rect x="44" y="190" width="160" height="110" rx="12" fill="#1c2635"/>
+    <rect x="278" y="178" width="164" height="134" rx="12" fill="#32271a" stroke="#ff9c3d" stroke-width="2"/>
+    <rect x="516" y="190" width="160" height="110" rx="12" fill="#1c2635"/>
+    <g text-anchor="middle">
+      <text x="124" y="242" fill="#fff" font-size="24" font-weight="600">AI tools</text>
+      <text x="124" y="273" fill="#a6b2c2" font-size="19">One connector</text>
+      <text x="360" y="241" fill="#ffc64b" font-size="26" font-weight="700">Talisman</text>
+      <text x="360" y="275" fill="#dfc6a4" font-size="19">MCP context</text>
+      <text x="596" y="242" fill="#fff" font-size="24" font-weight="600">Your vault</text>
+      <text x="596" y="273" fill="#a6b2c2" font-size="19">Plain Markdown</text>
+    </g>
+    <text x="44" y="388" fill="#ffc64b" font-size="22">Shared context · Captured sessions · One write path</text>
+  </g>
+</svg>
