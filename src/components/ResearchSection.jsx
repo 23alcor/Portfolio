@@ -37,9 +37,9 @@ export const ResearchSection = () => {
                 <img
                   src={item.image}
                   alt=""
-                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className={`h-full w-full transition-transform duration-500 group-hover:scale-110 ${item.imageFit === "contain" ? "object-contain bg-secondary p-3" : "object-cover"}`}
                 />
-                <span className="absolute right-3 top-3 rounded-full border border-white/20 bg-black/60 px-2 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                <span data-status={item.status} className="research-status absolute right-3 top-3">
                   {item.status}
                 </span>
               </div>

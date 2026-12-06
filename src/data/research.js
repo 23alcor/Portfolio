@@ -82,6 +82,58 @@ export const research = [
     linkNote: "",
   },
   {
+    slug: "robust-deep-learning-power-systems",
+    title: "Robust Deep Learning for Power Systems",
+    description:
+      "Published Springer book chapter — a GAN-based purifier for defending deep learning models in power systems against adversarial attacks.",
+    image: "/projects/springer-power-systems.jpg",
+    imageFit: "contain",
+    tags: ["Book Chapter", "Adversarial ML", "Power Systems", "Deep Learning"],
+    status: "Published",
+    affiliation: "Springer · Published online October 6, 2026",
+    facts: [
+      { label: "Book", value: "Innovations in Data Science and Analytics" },
+      { label: "Series", value: "Studies in Big Data, volume 196" },
+      { label: "Pages", value: "449–469" },
+      { label: "Print year", value: "2027" },
+    ],
+    sections: [
+      {
+        heading: "The problem",
+        body: [
+          "Deep learning supports power-grid monitoring and decision-making, but carefully perturbed inputs can undermine its predictions and the reliability of the systems that depend on them.",
+        ],
+      },
+      {
+        heading: "The defense",
+        body: [
+          "The chapter presents a GAN-based purification defense, evaluated on Oak Ridge National Laboratory power-system datasets against DeepFool, JSMA, FGSM, and Carlini–Wagner attacks.",
+        ],
+      },
+    ],
+    citation: {
+      authors: ["Ralphael Alcober", "Ilian Pangan", "Yi Wang"],
+      title: "Enhancing the Robustness of Deep Learning Models in Power Systems against Adversarial Attacks",
+      venue: "Innovations in Data Science and Analytics. Studies in Big Data, vol. 196. Springer, Cham, 2027, pp. 449–469. Published online October 6, 2026.",
+      doi: "10.1007/978-3-032-23522-0_20",
+      bibtex: `@incollection{alcober2027enhancing,
+  author    = {Alcober, Ralphael and Pangan, Ilian and Wang, Yi},
+  title     = {Enhancing the Robustness of Deep Learning Models in Power Systems against Adversarial Attacks},
+  booktitle = {Innovations in Data Science and Analytics},
+  series    = {Studies in Big Data},
+  volume    = {196},
+  publisher = {Springer},
+  address   = {Cham},
+  year      = {2027},
+  pages     = {449--469},
+  doi       = {10.1007/978-3-032-23522-0_20}
+}`,
+    },
+    paperUrl: "https://link.springer.com/chapter/10.1007/978-3-032-23522-0_20",
+    paperLabel: "Read on Springer",
+    linkNote: "",
+  },
+  {
     slug: "hpc-gpu-training",
     title: "HPC & Parallel GPU Computing for ML Training",
     description:
@@ -184,7 +236,7 @@ export const research = [
     // The card thumbnail isn't a figure from this paper, so leave it out of link previews.
     ogImage: null,
     tags: ["Adversarial ML", "Power Systems", "Robustness", "Deep Learning"],
-    status: "Accepted",
+    status: "Published",
     affiliation: "IEEE UEMCON 2026 · New York · October 7–9, 2026",
     facts: [
       {
@@ -219,26 +271,34 @@ export const research = [
       {
         heading: "Where it stands",
         body: [
-          "Accepted for physical presentation at IEEE UEMCON 2026 in New York (October 7–9), with Ilian Pangan, Vincent Vocal, Andre Cartagena and Dr. Yi Wang. Results and the IEEE Xplore link will be posted here once the proceedings are published.",
+          "Published in the IEEE UEMCON 2026 proceedings, pp. 318–324, with Vincent Vocal, Andre Cartagena, Ilian Pangan, and Yi Wang. The paper is available on IEEE Xplore.",
         ],
       },
     ],
     citation: {
       authors: [
         "Ralphael Alcober",
-        "Ilian Tyrrell Pangan",
         "Vincent Vocal",
-        "Yi Wang",
         "Andre Cartagena",
+        "Ilian Pangan",
+        "Yi Wang",
       ],
       title:
         "Generalizing to Unseen Adversarial Attacks in Industrial Control System Intrusion Detection with a Denoising Autoencoder Purifier",
       venue:
-        "2026 IEEE Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON), New York, October 2026. Accepted for physical presentation.",
+        "2026 IEEE 17th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON), New York, October 2026, pp. 318–324.",
+      doi: "10.1109/UEMCON70256.2026.11775502",
+      bibtex: `@inproceedings{alcober2026generalizing,
+  author    = {Alcober, Ralphael and Vocal, Vincent and Cartagena, Andre and Pangan, Ilian and Wang, Yi},
+  title     = {Generalizing to Unseen Adversarial Attacks in Industrial Control System Intrusion Detection with a Denoising Autoencoder Purifier},
+  booktitle = {2026 IEEE 17th Annual Ubiquitous Computing, Electronics and Mobile Communication Conference (UEMCON)},
+  year      = {2026},
+  pages     = {318--324},
+  doi       = {10.1109/UEMCON70256.2026.11775502}
+}`,
     },
-    paperUrl: "",
-    linkNote:
-      "Accepted for presentation — the paper will be linked here once it is on IEEE Xplore.",
+    paperUrl: "https://ieeexplore.ieee.org/document/11775502",
+    linkNote: "",
   },
 ];
 

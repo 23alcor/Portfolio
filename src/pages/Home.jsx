@@ -12,11 +12,11 @@ export const Home = () => {
       <HeroSection />
     </main>
 
+    <ExperienceSection/>
+
     <ProjectSection/>
 
     <ResearchSection/>
-
-    <ExperienceSection/>
 
     <ContactSection/>
 

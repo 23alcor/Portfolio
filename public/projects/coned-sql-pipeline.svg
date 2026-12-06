@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title description">
+  <title id="title">SQL pipeline before and after</title>
+  <desc id="description">A frozen data source was replaced with a live SQL database, fixing record labels as records aged out.</desc>
+  <rect width="640" height="400" fill="#101722"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="170" y="64" fill="#9ba7b7" font-size="22">Before</text>
+    <text x="470" y="64" fill="#ffc64b" font-size="22">After</text>
+    <g stroke="#7e8a9d" stroke-width="3" fill="#1b2534">
+      <path d="M108 120v98c0 26 124 26 124 0v-98"/>
+      <ellipse cx="170" cy="120" rx="62" ry="20"/>
+      <path d="M108 153c0 26 124 26 124 0M108 185c0 26 124 26 124 0" fill="none"/>
+    </g>
+    <g stroke="#ff9b3d" stroke-width="3" fill="#352719">
+      <path d="M408 120v98c0 26 124 26 124 0v-98"/>
+      <ellipse cx="470" cy="120" rx="62" ry="20"/>
+      <path d="M408 153c0 26 124 26 124 0M408 185c0 26 124 26 124 0" fill="none"/>
+    </g>
+    <path d="M277 169h86m-18-18 18 18-18 18" fill="none" stroke="#ffc64b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="170" y="284" fill="#c2cbd7" font-size="26" font-weight="600">Frozen source</text>
+    <text x="470" y="284" fill="#fff" font-size="26" font-weight="600">Live SQL database</text>
+    <text x="320" y="350" fill="#ffc64b" font-size="24">Live data. Correct record labels.</text>
+  </g>
+</svg>

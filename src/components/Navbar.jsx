@@ -5,9 +5,9 @@ import { Menu, X } from "lucide-react"
 
 const navItems = [
   {name: "Home", href: "#hero"},
+  {name: "Experience", href: "#experience"},
   {name: "Projects", href: "#projects"},
   {name: "Research", href: "#research"},
-  {name: "Experience", href: "#experience"},
   {name: "Contact", href: "#contact"},
 
 
@@ -44,7 +44,7 @@ export const Navbar = () => {
     <div className='container flex items-center justify-between'>
       <SectionLink className="text-xl font-bold text-primary flex items-center" href="#hero">
         <span className="relative z-10">
-          <span className="text-glow text-foreground"> Ralphael </span> Portfolio
+          <span className="text-foreground"> Ralphael </span> Portfolio
         </span>
       </SectionLink>
 

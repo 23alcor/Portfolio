@@ -63,7 +63,7 @@ const AuthorList = ({ authors }) =>
 const Header = ({ entry }) => (
   <header className="mt-8">
     <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-      <Pill>{entry.status}</Pill>
+      <span data-status={entry.status} className="research-status">{entry.status}</span>
       <span className="text-sm text-muted-foreground">{entry.affiliation}</span>
     </div>
 
@@ -97,7 +97,7 @@ const Header = ({ entry }) => (
               rel="noopener noreferrer"
               className="cosmic-button inline-flex items-center gap-2"
             >
-              Read on IEEE Xplore <ExternalLink size={16} />
+              {entry.paperLabel ?? "Read on IEEE Xplore"} <ExternalLink size={16} />
             </a>
             {entry.citation?.bibtex && (
               <a
@@ -299,7 +299,7 @@ const MoreResearch = ({ items }) => (
           to={researchPath(item)}
           className="group flex flex-col rounded-lg border bg-card p-5 card-hover"
         >
-          <span className="text-xs text-muted-foreground">{item.status}</span>
+          <span data-status={item.status} className="research-status">{item.status}</span>
           <h3 className="mt-1 font-semibold transition-colors group-hover:text-primary">
             {item.title}
           </h3>

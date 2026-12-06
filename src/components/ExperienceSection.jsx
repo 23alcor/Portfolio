@@ -5,6 +5,30 @@ import ralphCustomsLogo from "../assets/ralph_customs_logo.png";
 
 const workHistory = [
   {
+    role: "Engineering Co-Op",
+    org: "Consolidated Edison (Con Edison)",
+    location: "New York, NY",
+    period: "Aug 2025 – Present",
+    logo: conEdLogo,
+    projects: [
+      {
+        title: "SQL Data Pipeline Rewrite",
+        image: "/projects/coned-sql-pipeline.svg",
+        imageAlt: "Before: frozen data source. After: live SQL database with corrected record labels.",
+      },
+      {
+        title: "Prototype Report Application",
+        image: "/projects/coned-prototype-report.png",
+        imageAlt: "Prototype report workstation with photo labels, report details, and PDF and Excel export controls",
+      },
+      {
+        title: "Test Sheet Scanner (Applied Deep Learning)",
+        image: "/projects/coned-test-sheet-scanner.png",
+        imageAlt: "Test sheet scanner reviewing a handwritten transformer serial number and manufacturer",
+      },
+    ],
+  },
+  {
     role: "Summer Researcher — HPC & Parallel GPU Computing",
     org: "Manhattan University Research Group",
     location: "Riverdale, NY",
@@ -26,40 +50,6 @@ const workHistory = [
       "Developed end-to-end data pipelines and model-training workflows for Industrial Control System (ICS) datasets using Python and PyTorch.",
       "Built scalable preprocessing pipelines with Python, NumPy, and pandas to clean, filter, and transform large ICS datasets for downstream model training.",
       "Led a team of undergraduate researchers under faculty mentorship, using Git for version control, to refine project design and produce a published research paper.",
-    ],
-  },
-  {
-    role: "Engineering Co-Op, Failure Analysis",
-    org: "Consolidated Edison (Con Edison)",
-    location: "New York, NY",
-    period: "Aug 2025 – Present",
-    logo: conEdLogo,
-    projects: [
-      {
-        title: "SQL Data Pipeline Rewrite",
-        description:
-          "Rewrote a decade-old internal data pipeline against a live SQL database, migrating off a deprecated frozen data source and eliminating a silent data-integrity bug that mislabeled records as they aged out.",
-      },
-      {
-        title: "Standalone ML Tool Deployment",
-        description:
-          "Packaged the internal machine-learning tool into a standalone Windows executable with PyInstaller using a Docker-based build environment, enabling one-click deployment for new co-ops on unconfigured machines.",
-      },
-      {
-        title: "Failure-Classification GUI",
-        description:
-          "Built a Tkinter GUI front-end so non-technical engineers can run failure-classification workflows point-and-click, without the command line.",
-      },
-      {
-        title: "Photo Report Generator",
-        description:
-          "A tool that ingests field photos of a transformer, lets the user label and caption each image, and formats them into an industry-standard appendix for equipment reports \u2014 replacing manual image formatting with consistent, repeatable output.",
-      },
-      {
-        title: "Return-to-Service Report Generator",
-        description:
-          "Auto-populates a standardized report template with a unit's data for transformers cleared to return to service, turning manual data entry and formatting into a one-pass generated document.",
-      },
     ],
   },
   {
@@ -134,16 +124,20 @@ const ExperienceCard = ({ item }) => {
             <span className="text-muted-foreground font-normal">· {item.location}</span>
           </p>
           {item.projects ? (
-            <div className="mt-4 space-y-4">
+            <div className="mt-6 space-y-4">
               <h4 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide">
-                Projects shipped to the team
+                Deployed Projects
               </h4>
-              {item.projects.map((proj, i) => (
-                <div key={i}>
-                  <h4 className="font-medium">{proj.title}</h4>
-                  <p className="text-muted-foreground">{proj.description}</p>
-                </div>
-              ))}
+              <div className="grid gap-4 md:grid-cols-3">
+                {item.projects.map((project) => (
+                  <article key={project.title} className="flex min-h-36 flex-col overflow-hidden rounded-lg border border-border bg-secondary/60">
+                    {project.image && (
+                      <img src={project.image} alt={project.imageAlt} loading="lazy" className="aspect-[16/10] w-full border-b border-border object-cover object-top" />
+                    )}
+                    <h4 className="mt-auto p-5 text-lg font-semibold leading-snug">{project.title}</h4>
+                  </article>
+                ))}
+              </div>
             </div>
           ) : (
             <ul className="mt-4 space-y-2">

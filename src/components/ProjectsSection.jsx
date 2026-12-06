@@ -2,6 +2,15 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 
 const projects = [
   {
+    id: 6,
+    title: "Talisman — AI Context Manager",
+    description:
+      "A self-hosted context manager that connects AI tools to a shared Markdown vault through MCP. Includes searchable project context, automatic coding-session capture, and a queued write path applied by a single vault writer. Built with Cloudflare Workers and D1, with Python tools for vault sync and session capture.",
+    image: "/projects/talisman.svg",
+    tags: ["MCP, Cloudflare Workers, D1, Python"],
+    githubUrl: "https://github.com/23alcor/Talisman",
+  },
+  {
     id: 5,
     title: "Confiance — XRPL Lending Platform",
     description:
@@ -85,7 +94,7 @@ export const ProjectSection = () => {
               <div className="p-6">
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.tags.map((tag) => (
-                    <span className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground">
+                    <span key={tag} className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground">
                       {tag}
                     </span>
                   ))}
