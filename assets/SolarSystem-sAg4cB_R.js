@@ -1,4 +1,4 @@
-import{r as pa,j as ma}from"./index-CKvB2TAi.js";/**
+import{r as pa,j as ma}from"./index-DrRDyVqO.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
